@@ -3,7 +3,7 @@
 import reflex as rx
 
 from rxconfig import config
-
+from .components.base import base_layout
 
 class State(rx.State):
     """The app state."""
@@ -11,7 +11,7 @@ class State(rx.State):
 
 def index() -> rx.Component:
     # Welcome Page (Index)
-    return rx.container(
+    return base_layout(
         rx.color_mode.button(position="top-right"),
         rx.vstack(
             rx.heading("Welcome to Reflex!", size="9"),
